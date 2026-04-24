@@ -1,0 +1,35 @@
+# Secrets — never commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Data & generated outputs
+data/
+results.csv
+urls.txt
+
+# Node / Frontend
+node_modules/
+genesiskb-frontend/node_modules/
+genesiskb-frontend/dist/
+genesiskb-frontend/.vite/
+*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,27 @@
+# New STT providers
+openai>=1.0.0
+google-genai>=1.0.0
+sarvamai
+
+# Evaluation metrics
+jiwer
+rapidfuzz
+
+# Storage
+sqlmodel
+pandas
+
+# API
+fastapi>=0.111.0
+uvicorn[standard]
+
+# Discovery
+httpx
+beautifulsoup4
+lxml
+
+# Utilities
+python-dotenv
+rich
+pydub
+click
